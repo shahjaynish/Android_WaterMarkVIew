@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="WaterMarkView">
+        <attr name="wm_text" format="string"/>
+        <attr name="wm_textColor" format="color"/>
+        <attr name="wm_textSize" format="dimension"/>
+        <attr name="wm_rotation" format="float"/>
+        <attr name="wm_opacity" format="integer"/>
+    </declare-styleable>
+</resources>
