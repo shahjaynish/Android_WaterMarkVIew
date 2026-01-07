@@ -1,10 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <declare-styleable name="WaterMarkView">
+
+        <!-- Text -->
         <attr name="wm_text" format="string"/>
         <attr name="wm_textColor" format="color"/>
         <attr name="wm_textSize" format="dimension"/>
+
+        <!-- Image -->
+        <attr name="wm_image" format="reference"/>
+        <attr name="wm_imageScale" format="float"/>
+
+        <!-- Common -->
         <attr name="wm_rotation" format="float"/>
         <attr name="wm_opacity" format="integer"/>
+
+        <!-- Repeat -->
+        <attr name="wm_repeat" format="boolean"/>
+        <attr name="wm_spacing" format="dimension"/>
+
     </declare-styleable>
 </resources>
+
+

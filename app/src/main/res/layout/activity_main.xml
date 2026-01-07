@@ -17,12 +17,12 @@
 
     <!-- Watermark overlay -->
     <com.ext.watermarkview.WaterMarkView
-        android:id="@+id/watermarkView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        app:wm_text="CONFIDENTIAL"
+        app:wm_image="@drawable/img"
+        app:wm_imageScale="0.5"
         app:wm_rotation="-45"
-        app:wm_textSize="22sp"
         app:wm_opacity="70"/>
+
 
 </FrameLayout>
